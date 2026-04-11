@@ -29,6 +29,13 @@ North America
     Canada
     Mexico
     Guatemala
+Oceania
+    Australia
+        Australia — The largest country in Oceania. Known for unique wildlife, the Outback, and cities like Sydney and Melbourne
+    New Zealand
+        Two main islands, known for stunning landscapes, Māori culture, and being the filming location of Lord of the Rings.
+    Fiji
+        An archipelago of ~330 islands in the South Pacific. Major tourism hub, known for beaches and coral reefs.
 """
 
 
@@ -36,7 +43,7 @@ North America
 
 print("Welcome to the world tour!")
 print("Please select the Continent you would like to visit ")
-continent = int(input(" 1.Asia\n 2.Africa\n 3.Europe\n 4.North-America "))
+continent = int(input(" 1.Asia\n 2.Africa\n 3.Europe\n 4.North-America\n5.Oceania "))
 if continent == 1:
     print("Thank you for choosing Asia.")
     country = int(input(" 1.India\n 2.Bhutan\n 3.Iran\n 4.Palestine "))
@@ -92,6 +99,18 @@ elif continent == 4:
         print("Mexico is a federal republic in southern North America, the third‑largest country in Latin America, and the world’s largest Spanish‑speaking nation.")
     elif country == 4:
         print("Guatemala is a Central American country known for its strong Indigenous Maya heritage, mountainous landscapes, active volcanoes, and a complex political history.")
+    else:
+        print("sorry we do not have that country yet")
+elif continent == 5:
+    print("Thank you for choosing North America ")
+    country = int(input(" 1.Australia\n 2.New zealand\n 3.Fiji "))
+
+    if country == 1:
+        print("The largest country in Oceania. Known for unique wildlife, the Outback, and cities like Sydney and Melbourne. Population")
+    elif country == 2:
+        print("Two main islands, known for stunning landscapes, Māori culture, and being the filming location of Lord of the Rings.")
+    elif country == 3:
+        print("An archipelago of ~330 islands in the South Pacific. Major tourism hub, known for beaches and coral reefs.")
     else:
         print("sorry we do not have that country yet")
 else:
